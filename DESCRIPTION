@@ -1,5 +1,5 @@
 Package: csawUsersGuide
-Version: 1.29.0
+Version: 1.30.0
 Date: 2020-11-25
 Title: csaw User's Guide
 Authors@R: person("Aaron", "Lun", role=c("aut", "cre"), email =
